@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChemScan 试剂扫码</string>
+    <string name="mode_in">入库 +</string>
+    <string name="mode_out">出库 -</string>
+    <string name="btn_records">台账</string>
+    <string name="btn_docs">金山表格</string>
+    <string name="btn_settings">设置</string>
+    <string name="btn_torch">手电筒</string>
+    <string name="btn_manual">手动录入</string>
+    <string name="btn_pause">暂停扫描</string>
+    <string name="btn_resume">继续扫描</string>
+    <string name="scan_hint">对准试剂瓶标签（CAS号 / 药名 / 二维码），无需按快门</string>
+</resources>
