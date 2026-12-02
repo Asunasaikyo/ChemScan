@@ -145,7 +145,7 @@ class ZonesActivity : AppCompatActivity() {
             val effectiveUrl = SyncManager.resolveZoneUrl(zone, settings)
             val tab = ZoneQrHelper.extractTabParam(effectiveUrl)
             tvUrl.text = if (!tab.isNullOrBlank()) {
-                "已绑定分区Sheet (?tab=$tab)：$effectiveUrl"
+                "已绑定分区页 ($tab)：$effectiveUrl"
             } else if (zone.sheetUrl.isNotBlank() && zone.sheetUrl != SyncManager.DEFAULT_DOCS_URL) {
                 "已绑定分区链接：$effectiveUrl"
             } else {

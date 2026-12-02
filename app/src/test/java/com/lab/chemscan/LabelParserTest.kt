@@ -127,5 +127,12 @@ class LabelParserTest {
         assertEquals("实验台上层", ZoneQrHelper.extractZoneHintFromQr(qrFallback))
         assertNull(ZoneQrHelper.extractTabParam("https://www.kdocs.cn/l/main999"))
         assertNull(ZoneQrHelper.extractZoneHintFromQr("https://www.kdocs.cn/l/main999"))
+
+        val wpsZone = LabZone(id = 3, name = "试剂柜第二层", sheetUrl = "https://www.kdocs.cn/l/demo123#sheet=abc123")
+        val qrWps = ZoneQrHelper.buildZoneQrContent(wpsZone, "https://www.kdocs.cn/l/main999")
+        assertTrue(qrWps.startsWith("https://www.kdocs.cn/l/demo123#sheet=abc123&chemscan_zone="))
+        assertEquals("abc123", ZoneQrHelper.extractTabParam(qrWps))
+        assertEquals("试剂柜第二层", ZoneQrHelper.extractZoneHintFromQr(qrWps))
+        assertEquals("https://www.kdocs.cn/l/demo123#sheet=abc123", ZoneQrHelper.stripChemScanAnchor(qrWps))
     }
 }

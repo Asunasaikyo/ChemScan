@@ -363,7 +363,7 @@ class MainActivity : AppCompatActivity() {
 
             val hint = ZoneQrHelper.extractZoneHintFromQr(code)
             if (!hint.isNullOrBlank()) {
-                val cleanUrl = code.substringBefore("#").trim()
+                val cleanUrl = ZoneQrHelper.stripChemScanAnchor(code)
                 val created = LabZone(
                     name = hint,
                     sheetUrl = if (cleanUrl == SyncManager.DEFAULT_DOCS_URL) "" else cleanUrl,

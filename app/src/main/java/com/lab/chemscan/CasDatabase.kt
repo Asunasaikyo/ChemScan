@@ -257,10 +257,10 @@ class CasDatabase(private val context: Context) :
             if (matchedByTab != null) return matchedByTab
         }
 
-        val baseClean = clean.substringBefore("#")
+        val baseClean = ZoneQrHelper.stripChemScanAnchor(clean)
         if (baseClean.isNotEmpty() && baseClean != SyncManager.DEFAULT_DOCS_URL) {
             val matchedByUrl = zones.firstOrNull {
-                val zu = it.sheetUrl.substringBefore("#")
+                val zu = ZoneQrHelper.stripChemScanAnchor(it.sheetUrl)
                 zu.isNotEmpty() && zu != SyncManager.DEFAULT_DOCS_URL &&
                     zu.equals(baseClean, ignoreCase = true)
             }

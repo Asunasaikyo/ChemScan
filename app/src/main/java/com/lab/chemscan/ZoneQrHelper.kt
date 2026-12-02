@@ -19,6 +19,17 @@ object ZoneQrHelper {
 
     private const val ANCHOR_KEY = "chemscan_zone="
 
+    fun stripChemScanAnchor(url: String): String {
+        val trimmed = url.trim()
+        val hashIdx = trimmed.indexOf('#')
+        if (hashIdx < 0) return trimmed
+        val beforeHash = trimmed.substring(0, hashIdx)
+        val fragment = trimmed.substring(hashIdx + 1)
+        val keptParts = fragment.split('&')
+            .filter { it.isNotBlank() && !it.startsWith(ANCHOR_KEY) }
+        return if (keptParts.isEmpty()) beforeHash else "$beforeHash#${keptParts.joinToString("&")}"
+    }
+
     fun buildZoneQrContent(zone: LabZone, fallbackUrl: String = SyncManager.DEFAULT_DOCS_URL): String {
         val rawUrl = zone.sheetUrl.trim()
         val base = if (rawUrl.isNotEmpty() && rawUrl != SyncManager.DEFAULT_DOCS_URL) {
@@ -26,9 +37,10 @@ object ZoneQrHelper {
         } else {
             fallbackUrl.trim().ifEmpty { SyncManager.DEFAULT_DOCS_URL }
         }
-        val cleanBase = base.substringBefore("#")
+        val cleanBase = stripChemScanAnchor(base)
         val encoded = URLEncoder.encode(zone.name.trim(), "UTF-8")
-        return "$cleanBase#$ANCHOR_KEY$encoded"
+        val sep = if (cleanBase.contains('#')) "&" else "#"
+        return "$cleanBase$sep$ANCHOR_KEY$encoded"
     }
 
     fun extractZoneHintFromQr(rawCode: String): String? {
@@ -44,17 +56,10 @@ object ZoneQrHelper {
     }
 
     fun extractTabParam(url: String): String? {
-        val clean = url.substringBefore("#")
-        val queryIdx = clean.indexOf('?')
-        if (queryIdx < 0) return null
-        val query = clean.substring(queryIdx + 1)
-        for (pair in query.split('&')) {
-            val parts = pair.split('=', limit = 2)
-            if (parts.size == 2 && parts[0].equals("tab", ignoreCase = true) && parts[1].isNotBlank()) {
-                return parts[1].trim()
-            }
-        }
-        return null
+        val clean = stripChemScanAnchor(url)
+        val regex = Regex("(?:[?#&])(tab|sheet|gid)=([^&#]+)", RegexOption.IGNORE_CASE)
+        val match = regex.find(clean) ?: return null
+        return match.groupValues.getOrNull(2)?.trim()?.takeIf { it.isNotEmpty() }
     }
 
     fun createZoneStickerBitmap(zoneName: String, qrContent: String): Bitmap {

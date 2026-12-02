@@ -53,7 +53,11 @@
             android:layout_height="38dp"
             android:layout_marginEnd="6dp"
             android:layout_weight="1"
-            android:text="二维码贴纸"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingHorizontal="6dp"
+            android:singleLine="true"
+            android:text="二维码"
             android:textSize="12sp" />
 
         <com.google.android.material.button.MaterialButton
@@ -63,7 +67,11 @@
             android:layout_height="38dp"
             android:layout_marginEnd="6dp"
             android:layout_weight="1"
-            android:text="绑链接/编辑"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingHorizontal="6dp"
+            android:singleLine="true"
+            android:text="绑链接"
             android:textSize="12sp" />
 
         <com.google.android.material.button.MaterialButton
@@ -72,6 +80,10 @@
             android:layout_width="0dp"
             android:layout_height="38dp"
             android:layout_weight="1"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:paddingHorizontal="6dp"
+            android:singleLine="true"
             android:text="打开表格"
             android:textSize="12sp" />
     </LinearLayout>
