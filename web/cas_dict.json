@@ -1,0 +1,1913 @@
+[
+  {
+    "cas": "7681-11-0",
+    "name_cn": "碘化钾",
+    "name_en": "Potassium iodide",
+    "formula": "KI",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "1309-48-4",
+    "name_cn": "氧化镁",
+    "name_en": "Magnesium oxide",
+    "formula": "MgO",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "7732-18-5",
+    "name_cn": "去离子水/超纯水",
+    "name_en": "Water",
+    "formula": "H2O",
+    "hazard": "无"
+  },
+  {
+    "cas": "1310-58-3",
+    "name_cn": "氢氧化钾",
+    "name_en": "Potassium hydroxide",
+    "formula": "KOH",
+    "hazard": "强腐蚀性"
+  },
+  {
+    "cas": "1310-73-2",
+    "name_cn": "氢氧化钠",
+    "name_en": "Sodium hydroxide",
+    "formula": "NaOH",
+    "hazard": "强腐蚀性"
+  },
+  {
+    "cas": "7647-01-0",
+    "name_cn": "盐酸",
+    "name_en": "Hydrochloric acid",
+    "formula": "HCl",
+    "hazard": "强腐蚀性"
+  },
+  {
+    "cas": "7664-93-9",
+    "name_cn": "硫酸",
+    "name_en": "Sulfuric acid",
+    "formula": "H2SO4",
+    "hazard": "强腐蚀性"
+  },
+  {
+    "cas": "7697-37-2",
+    "name_cn": "硝酸",
+    "name_en": "Nitric acid",
+    "formula": "HNO3",
+    "hazard": "强腐蚀性/氧化性"
+  },
+  {
+    "cas": "7664-38-2",
+    "name_cn": "磷酸",
+    "name_en": "Phosphoric acid",
+    "formula": "H3PO4",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "64-19-7",
+    "name_cn": "乙酸（冰醋酸）",
+    "name_en": "Acetic acid",
+    "formula": "CH3COOH",
+    "hazard": "腐蚀性/易燃"
+  },
+  {
+    "cas": "64-18-6",
+    "name_cn": "甲酸",
+    "name_en": "Formic acid",
+    "formula": "HCOOH",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "1336-21-6",
+    "name_cn": "氨水",
+    "name_en": "Ammonium hydroxide",
+    "formula": "NH3·H2O",
+    "hazard": "腐蚀性/刺激性"
+  },
+  {
+    "cas": "7722-84-1",
+    "name_cn": "过氧化氢（双氧水）",
+    "name_en": "Hydrogen peroxide",
+    "formula": "H2O2",
+    "hazard": "氧化性/腐蚀性"
+  },
+  {
+    "cas": "7646-85-7",
+    "name_cn": "氯化锌",
+    "name_en": "Zinc chloride",
+    "formula": "ZnCl2",
+    "hazard": "腐蚀性/危害环境"
+  },
+  {
+    "cas": "7733-02-0",
+    "name_cn": "硫酸锌",
+    "name_en": "Zinc sulfate",
+    "formula": "ZnSO4",
+    "hazard": "刺激性/危害环境"
+  },
+  {
+    "cas": "7446-20-0",
+    "name_cn": "七水合硫酸锌",
+    "name_en": "Zinc sulfate heptahydrate",
+    "formula": "ZnSO4·7H2O",
+    "hazard": "刺激性/危害环境"
+  },
+  {
+    "cas": "7446-19-7",
+    "name_cn": "一水合硫酸锌",
+    "name_en": "Zinc sulfate monohydrate",
+    "formula": "ZnSO4·H2O",
+    "hazard": "刺激性/危害环境"
+  },
+  {
+    "cas": "1314-13-2",
+    "name_cn": "氧化锌",
+    "name_en": "Zinc oxide",
+    "formula": "ZnO",
+    "hazard": "危害环境"
+  },
+  {
+    "cas": "557-34-6",
+    "name_cn": "乙酸锌",
+    "name_en": "Zinc acetate",
+    "formula": "Zn(CH3COO)2",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "10196-18-6",
+    "name_cn": "六水合硝酸锌",
+    "name_en": "Zinc nitrate hexahydrate",
+    "formula": "Zn(NO3)2·6H2O",
+    "hazard": "氧化性/刺激性"
+  },
+  {
+    "cas": "7783-49-5",
+    "name_cn": "氟化锌",
+    "name_en": "Zinc fluoride",
+    "formula": "ZnF2",
+    "hazard": "有毒/刺激性"
+  },
+  {
+    "cas": "7779-90-0",
+    "name_cn": "磷酸锌",
+    "name_en": "Zinc phosphate",
+    "formula": "Zn3(PO4)2",
+    "hazard": "危害环境"
+  },
+  {
+    "cas": "7440-66-6",
+    "name_cn": "金属锌（锌粉/锌箔）",
+    "name_en": "Zinc",
+    "formula": "Zn",
+    "hazard": "易燃(粉体)"
+  },
+  {
+    "cas": "7647-14-5",
+    "name_cn": "氯化钠",
+    "name_en": "Sodium chloride",
+    "formula": "NaCl",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7447-40-7",
+    "name_cn": "氯化钾",
+    "name_en": "Potassium chloride",
+    "formula": "KCl",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7758-02-3",
+    "name_cn": "溴化钾",
+    "name_en": "Potassium bromide",
+    "formula": "KBr",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "7647-15-6",
+    "name_cn": "溴化钠",
+    "name_en": "Sodium bromide",
+    "formula": "NaBr",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7681-82-5",
+    "name_cn": "碘化钠",
+    "name_en": "Sodium iodide",
+    "formula": "NaI",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "7681-49-4",
+    "name_cn": "氟化钠",
+    "name_en": "Sodium fluoride",
+    "formula": "NaF",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "7789-23-3",
+    "name_cn": "氟化钾",
+    "name_en": "Potassium fluoride",
+    "formula": "KF",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "7778-80-5",
+    "name_cn": "硫酸钾",
+    "name_en": "Potassium sulfate",
+    "formula": "K2SO4",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7757-82-6",
+    "name_cn": "硫酸钠",
+    "name_en": "Sodium sulfate",
+    "formula": "Na2SO4",
+    "hazard": "普通"
+  },
+  {
+    "cas": "497-19-8",
+    "name_cn": "碳酸钠",
+    "name_en": "Sodium carbonate",
+    "formula": "Na2CO3",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "584-08-7",
+    "name_cn": "碳酸钾",
+    "name_en": "Potassium carbonate",
+    "formula": "K2CO3",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "144-55-8",
+    "name_cn": "碳酸氢钠",
+    "name_en": "Sodium bicarbonate",
+    "formula": "NaHCO3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "298-14-6",
+    "name_cn": "碳酸氢钾",
+    "name_en": "Potassium bicarbonate",
+    "formula": "KHCO3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7758-11-4",
+    "name_cn": "磷酸氢二钾",
+    "name_en": "Dipotassium hydrogen phosphate",
+    "formula": "K2HPO4",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7778-77-0",
+    "name_cn": "磷酸二氢钾",
+    "name_en": "Potassium dihydrogen phosphate",
+    "formula": "KH2PO4",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7558-79-4",
+    "name_cn": "磷酸氢二钠",
+    "name_en": "Disodium hydrogen phosphate",
+    "formula": "Na2HPO4",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7558-80-7",
+    "name_cn": "磷酸二氢钠",
+    "name_en": "Sodium dihydrogen phosphate",
+    "formula": "NaH2PO4",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7601-54-9",
+    "name_cn": "磷酸三钠",
+    "name_en": "Trisodium phosphate",
+    "formula": "Na3PO4",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "7778-53-2",
+    "name_cn": "磷酸三钾",
+    "name_en": "Tripotassium phosphate",
+    "formula": "K3PO4",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "7722-64-7",
+    "name_cn": "高锰酸钾",
+    "name_en": "Potassium permanganate",
+    "formula": "KMnO4",
+    "hazard": "氧化性/易制爆"
+  },
+  {
+    "cas": "7778-50-9",
+    "name_cn": "重铬酸钾",
+    "name_en": "Potassium dichromate",
+    "formula": "K2Cr2O7",
+    "hazard": "强氧化性/剧毒"
+  },
+  {
+    "cas": "7789-00-6",
+    "name_cn": "铬酸钾",
+    "name_en": "Potassium chromate",
+    "formula": "K2CrO4",
+    "hazard": "氧化性/有毒"
+  },
+  {
+    "cas": "7757-79-1",
+    "name_cn": "硝酸钾",
+    "name_en": "Potassium nitrate",
+    "formula": "KNO3",
+    "hazard": "氧化性/易制爆"
+  },
+  {
+    "cas": "7631-99-4",
+    "name_cn": "硝酸钠",
+    "name_en": "Sodium nitrate",
+    "formula": "NaNO3",
+    "hazard": "氧化性/易制爆"
+  },
+  {
+    "cas": "7775-09-9",
+    "name_cn": "氯酸钠",
+    "name_en": "Sodium chlorate",
+    "formula": "NaClO3",
+    "hazard": "强氧化性/易制爆"
+  },
+  {
+    "cas": "7632-00-0",
+    "name_cn": "亚硝酸钠",
+    "name_en": "Sodium nitrite",
+    "formula": "NaNO2",
+    "hazard": "氧化性/有毒"
+  },
+  {
+    "cas": "7758-09-0",
+    "name_cn": "亚硝酸钾",
+    "name_en": "Potassium nitrite",
+    "formula": "KNO2",
+    "hazard": "氧化性/有毒"
+  },
+  {
+    "cas": "12125-02-9",
+    "name_cn": "氯化铵",
+    "name_en": "Ammonium chloride",
+    "formula": "NH4Cl",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "7783-20-2",
+    "name_cn": "硫酸铵",
+    "name_en": "Ammonium sulfate",
+    "formula": "(NH4)2SO4",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7727-54-0",
+    "name_cn": "过硫酸铵",
+    "name_en": "Ammonium persulfate",
+    "formula": "(NH4)2S2O8",
+    "hazard": "氧化性/刺激性"
+  },
+  {
+    "cas": "7775-27-1",
+    "name_cn": "过硫酸钠",
+    "name_en": "Sodium persulfate",
+    "formula": "Na2S2O8",
+    "hazard": "氧化性/刺激性"
+  },
+  {
+    "cas": "7727-21-1",
+    "name_cn": "过硫酸钾",
+    "name_en": "Potassium persulfate",
+    "formula": "K2S2O8",
+    "hazard": "氧化性/刺激性"
+  },
+  {
+    "cas": "7681-57-4",
+    "name_cn": "焦亚硫酸钠",
+    "name_en": "Sodium metabisulfite",
+    "formula": "Na2S2O5",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "7772-98-7",
+    "name_cn": "硫代硫酸钠",
+    "name_en": "Sodium thiosulfate",
+    "formula": "Na2S2O3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7757-83-7",
+    "name_cn": "亚硫酸钠",
+    "name_en": "Sodium sulfite",
+    "formula": "Na2SO3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7775-14-6",
+    "name_cn": "连二亚硫酸钠（保险粉）",
+    "name_en": "Sodium hydrosulfite",
+    "formula": "Na2S2O4",
+    "hazard": "自燃危险"
+  },
+  {
+    "cas": "10043-35-3",
+    "name_cn": "硼酸",
+    "name_en": "Boric acid",
+    "formula": "H3BO3",
+    "hazard": "生殖毒性警示"
+  },
+  {
+    "cas": "1303-96-4",
+    "name_cn": "十水合四硼酸钠（硼砂）",
+    "name_en": "Sodium tetraborate decahydrate",
+    "formula": "Na2B4O7·10H2O",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "7786-30-3",
+    "name_cn": "无水氯化镁",
+    "name_en": "Magnesium chloride",
+    "formula": "MgCl2",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7791-18-6",
+    "name_cn": "六水合氯化镁",
+    "name_en": "Magnesium chloride hexahydrate",
+    "formula": "MgCl2·6H2O",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7487-88-9",
+    "name_cn": "无水硫酸镁",
+    "name_en": "Magnesium sulfate",
+    "formula": "MgSO4",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7783-40-6",
+    "name_cn": "氟化镁",
+    "name_en": "Magnesium fluoride",
+    "formula": "MgF2",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "10043-52-4",
+    "name_cn": "无水氯化钙",
+    "name_en": "Calcium chloride",
+    "formula": "CaCl2",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "10035-04-8",
+    "name_cn": "二水合氯化钙",
+    "name_en": "Calcium chloride dihydrate",
+    "formula": "CaCl2·2H2O",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "10101-41-4",
+    "name_cn": "二水合硫酸钙（石膏）",
+    "name_en": "Calcium sulfate dihydrate",
+    "formula": "CaSO4·2H2O",
+    "hazard": "普通"
+  },
+  {
+    "cas": "471-34-1",
+    "name_cn": "碳酸钙",
+    "name_en": "Calcium carbonate",
+    "formula": "CaCO3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "1305-62-0",
+    "name_cn": "氢氧化钙",
+    "name_en": "Calcium hydroxide",
+    "formula": "Ca(OH)2",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "7758-98-7",
+    "name_cn": "无水硫酸铜",
+    "name_en": "Copper(II) sulfate",
+    "formula": "CuSO4",
+    "hazard": "刺激性/危害环境"
+  },
+  {
+    "cas": "7758-99-8",
+    "name_cn": "五水合硫酸铜",
+    "name_en": "Copper(II) sulfate pentahydrate",
+    "formula": "CuSO4·5H2O",
+    "hazard": "刺激性/危害环境"
+  },
+  {
+    "cas": "7447-39-4",
+    "name_cn": "氯化铜",
+    "name_en": "Copper(II) chloride",
+    "formula": "CuCl2",
+    "hazard": "有害/危害环境"
+  },
+  {
+    "cas": "7440-50-8",
+    "name_cn": "金属铜（铜粉/铜箔）",
+    "name_en": "Copper",
+    "formula": "Cu",
+    "hazard": "普通"
+  },
+  {
+    "cas": "1317-38-0",
+    "name_cn": "氧化铜",
+    "name_en": "Copper(II) oxide",
+    "formula": "CuO",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "1317-39-1",
+    "name_cn": "氧化亚铜",
+    "name_en": "Copper(I) oxide",
+    "formula": "Cu2O",
+    "hazard": "有害/危害环境"
+  },
+  {
+    "cas": "7705-08-0",
+    "name_cn": "无水三氯化铁",
+    "name_en": "Iron(III) chloride",
+    "formula": "FeCl3",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "7782-63-0",
+    "name_cn": "七水合硫酸亚铁",
+    "name_en": "Iron(II) sulfate heptahydrate",
+    "formula": "FeSO4·7H2O",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "7783-85-9",
+    "name_cn": "硫酸亚铁铵",
+    "name_en": "Ammonium iron(II) sulfate",
+    "formula": "(NH4)2Fe(SO4)2·6H2O",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "1309-37-1",
+    "name_cn": "三氧化二铁",
+    "name_en": "Iron(III) oxide",
+    "formula": "Fe2O3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "1317-61-9",
+    "name_cn": "四氧化三铁",
+    "name_en": "Iron(II,III) oxide",
+    "formula": "Fe3O4",
+    "hazard": "普通"
+  },
+  {
+    "cas": "1344-28-1",
+    "name_cn": "氧化铝",
+    "name_en": "Aluminum oxide",
+    "formula": "Al2O3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7446-70-0",
+    "name_cn": "无水三氯化铝",
+    "name_en": "Aluminum chloride",
+    "formula": "AlCl3",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "13463-67-7",
+    "name_cn": "二氧化钛",
+    "name_en": "Titanium dioxide",
+    "formula": "TiO2",
+    "hazard": "普通"
+  },
+  {
+    "cas": "1313-13-9",
+    "name_cn": "二氧化锰",
+    "name_en": "Manganese(IV) oxide",
+    "formula": "MnO2",
+    "hazard": "氧化性/有害"
+  },
+  {
+    "cas": "10034-96-5",
+    "name_cn": "一水合硫酸锰",
+    "name_en": "Manganese(II) sulfate monohydrate",
+    "formula": "MnSO4·H2O",
+    "hazard": "有害/危害环境"
+  },
+  {
+    "cas": "7786-81-4",
+    "name_cn": "硫酸镍",
+    "name_en": "Nickel(II) sulfate",
+    "formula": "NiSO4",
+    "hazard": "有毒/致敏"
+  },
+  {
+    "cas": "1314-62-1",
+    "name_cn": "五氧化二钒",
+    "name_en": "Vanadium(V) oxide",
+    "formula": "V2O5",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "1313-27-5",
+    "name_cn": "三氧化钼",
+    "name_en": "Molybdenum trioxide",
+    "formula": "MoO3",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "1314-35-8",
+    "name_cn": "三氧化钨",
+    "name_en": "Tungsten trioxide",
+    "formula": "WO3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7761-88-8",
+    "name_cn": "硝酸银",
+    "name_en": "Silver nitrate",
+    "formula": "AgNO3",
+    "hazard": "强氧化性/腐蚀性"
+  },
+  {
+    "cas": "7631-86-9",
+    "name_cn": "二氧化硅（硅胶）",
+    "name_en": "Silicon dioxide",
+    "formula": "SiO2",
+    "hazard": "普通"
+  },
+  {
+    "cas": "1344-09-8",
+    "name_cn": "硅酸钠",
+    "name_en": "Sodium silicate",
+    "formula": "Na2SiO3",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "1312-76-1",
+    "name_cn": "硅酸钾",
+    "name_en": "Potassium silicate",
+    "formula": "K2SiO3",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "7440-44-0",
+    "name_cn": "活性炭/碳黑",
+    "name_en": "Activated carbon",
+    "formula": "C",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7447-41-8",
+    "name_cn": "氯化锂",
+    "name_en": "Lithium chloride",
+    "formula": "LiCl",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "7791-03-9",
+    "name_cn": "高氯酸锂",
+    "name_en": "Lithium perchlorate",
+    "formula": "LiClO4",
+    "hazard": "强氧化性"
+  },
+  {
+    "cas": "554-13-2",
+    "name_cn": "碳酸锂",
+    "name_en": "Lithium carbonate",
+    "formula": "Li2CO3",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "1310-65-2",
+    "name_cn": "氢氧化锂",
+    "name_en": "Lithium hydroxide",
+    "formula": "LiOH",
+    "hazard": "强腐蚀性"
+  },
+  {
+    "cas": "21324-40-3",
+    "name_cn": "六氟磷酸锂",
+    "name_en": "Lithium hexafluorophosphate",
+    "formula": "LiPF6",
+    "hazard": "腐蚀性/有毒"
+  },
+  {
+    "cas": "4408-64-4",
+    "name_cn": "N-甲基亚氨基二乙酸（MIDA）",
+    "name_en": "N-Methyliminodiacetic acid",
+    "formula": "C5H9NO4",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "5994-61-6",
+    "name_cn": "N-(膦酰甲基)亚氨基二乙酸（PMIDA）",
+    "name_en": "N-(Phosphonomethyl)iminodiacetic acid",
+    "formula": "C5H10NO7P",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "6419-19-8",
+    "name_cn": "氨基三亚甲基膦酸（ATMP）",
+    "name_en": "Aminotris(methylenephosphonic acid)",
+    "formula": "C3H12NO9P3",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "142-73-4",
+    "name_cn": "亚氨基二乙酸（IDA）",
+    "name_en": "Iminodiacetic acid",
+    "formula": "C4H7NO4",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "139-13-9",
+    "name_cn": "次氮基三乙酸（NTA）",
+    "name_en": "Nitrilotriacetic acid",
+    "formula": "C6H9NO6",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "60-00-4",
+    "name_cn": "乙二胺四乙酸（EDTA）",
+    "name_en": "Ethylenediaminetetraacetic acid",
+    "formula": "C10H16N2O8",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "6381-92-6",
+    "name_cn": "EDTA二钠二水合物",
+    "name_en": "EDTA disodium salt dihydrate",
+    "formula": "C10H14N2Na2O8·2H2O",
+    "hazard": "普通"
+  },
+  {
+    "cas": "2809-21-4",
+    "name_cn": "羟基乙叉二膦酸（HEDP）",
+    "name_en": "Etidronic acid",
+    "formula": "C2H8O7P2",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "56-40-6",
+    "name_cn": "甘氨酸",
+    "name_en": "Glycine",
+    "formula": "C2H5NO2",
+    "hazard": "普通"
+  },
+  {
+    "cas": "77-92-9",
+    "name_cn": "无水柠檬酸",
+    "name_en": "Citric acid",
+    "formula": "C6H8O7",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "68-04-2",
+    "name_cn": "柠檬酸三钠",
+    "name_en": "Trisodium citrate",
+    "formula": "Na3C6H5O7",
+    "hazard": "普通"
+  },
+  {
+    "cas": "6132-04-3",
+    "name_cn": "二水合柠檬酸钠",
+    "name_en": "Sodium citrate dihydrate",
+    "formula": "Na3C6H5O7·2H2O",
+    "hazard": "普通"
+  },
+  {
+    "cas": "866-84-2",
+    "name_cn": "柠檬酸钾",
+    "name_en": "Tripotassium citrate",
+    "formula": "K3C6H5O7",
+    "hazard": "普通"
+  },
+  {
+    "cas": "127-09-3",
+    "name_cn": "乙酸钠",
+    "name_en": "Sodium acetate",
+    "formula": "CH3COONa",
+    "hazard": "普通"
+  },
+  {
+    "cas": "127-08-2",
+    "name_cn": "乙酸钾",
+    "name_en": "Potassium acetate",
+    "formula": "CH3COOK",
+    "hazard": "普通"
+  },
+  {
+    "cas": "144-62-7",
+    "name_cn": "草酸",
+    "name_en": "Oxalic acid",
+    "formula": "H2C2O4",
+    "hazard": "有害/腐蚀性"
+  },
+  {
+    "cas": "124-04-9",
+    "name_cn": "己二酸",
+    "name_en": "Adipic acid",
+    "formula": "C6H10O4",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "110-15-6",
+    "name_cn": "丁二酸（琥珀酸）",
+    "name_en": "Succinic acid",
+    "formula": "C4H6O4",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "57-13-6",
+    "name_cn": "尿素",
+    "name_en": "Urea",
+    "formula": "CH4N2O",
+    "hazard": "普通"
+  },
+  {
+    "cas": "50-81-7",
+    "name_cn": "L-抗坏血酸（维生素C）",
+    "name_en": "L-Ascorbic acid",
+    "formula": "C6H8O6",
+    "hazard": "普通"
+  },
+  {
+    "cas": "50-99-7",
+    "name_cn": "D-葡萄糖",
+    "name_en": "D-Glucose",
+    "formula": "C6H12O6",
+    "hazard": "普通"
+  },
+  {
+    "cas": "57-50-1",
+    "name_cn": "蔗糖",
+    "name_en": "Sucrose",
+    "formula": "C12H22O11",
+    "hazard": "普通"
+  },
+  {
+    "cas": "67-56-1",
+    "name_cn": "甲醇",
+    "name_en": "Methanol",
+    "formula": "CH3OH",
+    "hazard": "易燃/有毒"
+  },
+  {
+    "cas": "64-17-5",
+    "name_cn": "无水乙醇",
+    "name_en": "Ethanol",
+    "formula": "C2H5OH",
+    "hazard": "易燃"
+  },
+  {
+    "cas": "67-63-0",
+    "name_cn": "异丙醇",
+    "name_en": "Isopropanol",
+    "formula": "C3H8O",
+    "hazard": "易燃"
+  },
+  {
+    "cas": "71-36-3",
+    "name_cn": "正丁醇",
+    "name_en": "1-Butanol",
+    "formula": "C4H10O",
+    "hazard": "易燃/刺激性"
+  },
+  {
+    "cas": "107-21-1",
+    "name_cn": "乙二醇",
+    "name_en": "Ethylene glycol",
+    "formula": "C2H6O2",
+    "hazard": "有害"
+  },
+  {
+    "cas": "56-81-5",
+    "name_cn": "甘油（丙三醇）",
+    "name_en": "Glycerol",
+    "formula": "C3H8O3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "67-64-1",
+    "name_cn": "丙酮",
+    "name_en": "Acetone",
+    "formula": "C3H6O",
+    "hazard": "易燃/易制毒"
+  },
+  {
+    "cas": "78-93-3",
+    "name_cn": "丁酮（甲乙酮）",
+    "name_en": "2-Butanone",
+    "formula": "C4H8O",
+    "hazard": "易燃/易制毒"
+  },
+  {
+    "cas": "108-94-1",
+    "name_cn": "环己酮",
+    "name_en": "Cyclohexanone",
+    "formula": "C6H10O",
+    "hazard": "易燃/有害"
+  },
+  {
+    "cas": "68-12-2",
+    "name_cn": "N,N-二甲基甲酰胺（DMF）",
+    "name_en": "N,N-Dimethylformamide",
+    "formula": "C3H7NO",
+    "hazard": "易燃/生殖毒性"
+  },
+  {
+    "cas": "127-19-5",
+    "name_cn": "N,N-二甲基乙酰胺（DMAC）",
+    "name_en": "N,N-Dimethylacetamide",
+    "formula": "C4H9NO",
+    "hazard": "生殖毒性"
+  },
+  {
+    "cas": "67-68-5",
+    "name_cn": "二甲基亚砜（DMSO）",
+    "name_en": "Dimethyl sulfoxide",
+    "formula": "C2H6OS",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "872-50-4",
+    "name_cn": "N-甲基吡咯烷酮（NMP）",
+    "name_en": "N-Methyl-2-pyrrolidone",
+    "formula": "C5H9NO",
+    "hazard": "刺激性/生殖毒性"
+  },
+  {
+    "cas": "109-99-9",
+    "name_cn": "四氢呋喃（THF）",
+    "name_en": "Tetrahydrofuran",
+    "formula": "C4H8O",
+    "hazard": "易燃/刺激性"
+  },
+  {
+    "cas": "123-91-1",
+    "name_cn": "1,4-二氧六环",
+    "name_en": "1,4-Dioxane",
+    "formula": "C4H8O2",
+    "hazard": "易燃/致癌警示"
+  },
+  {
+    "cas": "75-09-2",
+    "name_cn": "二氯甲烷（DCM）",
+    "name_en": "Dichloromethane",
+    "formula": "CH2Cl2",
+    "hazard": "有害"
+  },
+  {
+    "cas": "67-66-3",
+    "name_cn": "三氯甲烷（氯仿）",
+    "name_en": "Chloroform",
+    "formula": "CHCl3",
+    "hazard": "有毒/易制毒"
+  },
+  {
+    "cas": "141-78-6",
+    "name_cn": "乙酸乙酯",
+    "name_en": "Ethyl acetate",
+    "formula": "C4H8O2",
+    "hazard": "易燃"
+  },
+  {
+    "cas": "75-05-8",
+    "name_cn": "乙腈",
+    "name_en": "Acetonitrile",
+    "formula": "CH3CN",
+    "hazard": "易燃/有毒"
+  },
+  {
+    "cas": "108-88-3",
+    "name_cn": "甲苯",
+    "name_en": "Toluene",
+    "formula": "C7H8",
+    "hazard": "易燃/易制毒"
+  },
+  {
+    "cas": "110-54-3",
+    "name_cn": "正己烷",
+    "name_en": "n-Hexane",
+    "formula": "C6H14",
+    "hazard": "易燃/神经毒性"
+  },
+  {
+    "cas": "110-82-7",
+    "name_cn": "环己烷",
+    "name_en": "Cyclohexane",
+    "formula": "C6H12",
+    "hazard": "易燃"
+  },
+  {
+    "cas": "60-29-7",
+    "name_cn": "乙醚",
+    "name_en": "Diethyl ether",
+    "formula": "C4H10O",
+    "hazard": "极易燃/易制毒"
+  },
+  {
+    "cas": "110-86-1",
+    "name_cn": "吡啶",
+    "name_en": "Pyridine",
+    "formula": "C5H5N",
+    "hazard": "易燃/有害"
+  },
+  {
+    "cas": "121-44-8",
+    "name_cn": "三乙胺",
+    "name_en": "Triethylamine",
+    "formula": "C6H15N",
+    "hazard": "易燃/腐蚀性"
+  },
+  {
+    "cas": "96-49-1",
+    "name_cn": "碳酸乙烯酯（EC）",
+    "name_en": "Ethylene carbonate",
+    "formula": "C3H4O3",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "108-32-7",
+    "name_cn": "碳酸丙烯酯（PC）",
+    "name_en": "Propylene carbonate",
+    "formula": "C4H6O3",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "616-38-6",
+    "name_cn": "碳酸二甲酯（DMC）",
+    "name_en": "Dimethyl carbonate",
+    "formula": "C3H6O3",
+    "hazard": "易燃"
+  },
+  {
+    "cas": "105-58-8",
+    "name_cn": "碳酸二乙酯（DEC）",
+    "name_en": "Diethyl carbonate",
+    "formula": "C5H10O3",
+    "hazard": "易燃"
+  },
+  {
+    "cas": "623-53-0",
+    "name_cn": "碳酸甲乙酯（EMC）",
+    "name_en": "Ethyl methyl carbonate",
+    "formula": "C4H8O3",
+    "hazard": "易燃"
+  },
+  {
+    "cas": "24937-79-9",
+    "name_cn": "聚偏二氟乙烯（PVDF）",
+    "name_en": "Polyvinylidene fluoride",
+    "formula": "(C2H2F2)n",
+    "hazard": "普通"
+  },
+  {
+    "cas": "9002-84-0",
+    "name_cn": "聚四氟乙烯（PTFE）",
+    "name_en": "Polytetrafluoroethylene",
+    "formula": "(C2F4)n",
+    "hazard": "普通"
+  },
+  {
+    "cas": "9004-32-4",
+    "name_cn": "羧甲基纤维素钠（CMC-Na）",
+    "name_en": "Sodium carboxymethyl cellulose",
+    "formula": "CMC-Na",
+    "hazard": "普通"
+  },
+  {
+    "cas": "9003-01-4",
+    "name_cn": "聚丙烯酸（PAA）",
+    "name_en": "Poly(acrylic acid)",
+    "formula": "(C3H4O2)n",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "25322-68-3",
+    "name_cn": "聚乙二醇（PEG）",
+    "name_en": "Polyethylene glycol",
+    "formula": "H(OCH2CH2)nOH",
+    "hazard": "普通"
+  },
+  {
+    "cas": "9002-89-5",
+    "name_cn": "聚乙烯醇（PVA）",
+    "name_en": "Poly(vinyl alcohol)",
+    "formula": "(C2H4O)n",
+    "hazard": "普通"
+  },
+  {
+    "cas": "9003-39-8",
+    "name_cn": "聚乙烯吡咯烷酮（PVP）",
+    "name_en": "Polyvinylpyrrolidone",
+    "formula": "(C6H9NO)n",
+    "hazard": "普通"
+  },
+  {
+    "cas": "142-72-3",
+    "name_cn": "乙酸镁（醋酸镁）",
+    "name_en": "Magnesium acetate",
+    "formula": "Mg(CH3COO)2",
+    "hazard": "普通"
+  },
+  {
+    "cas": "16674-78-5",
+    "name_cn": "四水合乙酸镁",
+    "name_en": "Magnesium acetate tetrahydrate",
+    "formula": "Mg(CH3COO)2·4H2O",
+    "hazard": "普通"
+  },
+  {
+    "cas": "865-47-4",
+    "name_cn": "叔丁醇钾",
+    "name_en": "Potassium tert-butoxide",
+    "formula": "(CH3)3COK",
+    "hazard": "强腐蚀/遇湿易燃"
+  },
+  {
+    "cas": "7439-96-5",
+    "name_cn": "金属锰（锰粉/电解锰）",
+    "name_en": "Manganese",
+    "formula": "Mn",
+    "hazard": "普通"
+  },
+  {
+    "cas": "865-48-5",
+    "name_cn": "叔丁醇钠",
+    "name_en": "Sodium tert-butoxide",
+    "formula": "(CH3)3CONa",
+    "hazard": "强腐蚀/易燃"
+  },
+  {
+    "cas": "124-41-4",
+    "name_cn": "甲醇钠",
+    "name_en": "Sodium methoxide",
+    "formula": "CH3ONa",
+    "hazard": "强腐蚀/自燃"
+  },
+  {
+    "cas": "141-52-6",
+    "name_cn": "乙醇钠",
+    "name_en": "Sodium ethoxide",
+    "formula": "C2H5ONa",
+    "hazard": "强腐蚀/易燃"
+  },
+  {
+    "cas": "7439-89-6",
+    "name_cn": "金属铁（铁粉）",
+    "name_en": "Iron",
+    "formula": "Fe",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7429-90-5",
+    "name_cn": "金属铝（铝粉/铝箔）",
+    "name_en": "Aluminum",
+    "formula": "Al",
+    "hazard": "易燃(粉体)"
+  },
+  {
+    "cas": "7439-95-4",
+    "name_cn": "金属镁（镁粉/镁带）",
+    "name_en": "Magnesium",
+    "formula": "Mg",
+    "hazard": "易燃/遇水放气"
+  },
+  {
+    "cas": "7440-02-0",
+    "name_cn": "金属镍（镍粉/泡沫镍）",
+    "name_en": "Nickel",
+    "formula": "Ni",
+    "hazard": "致敏/疑似致癌"
+  },
+  {
+    "cas": "7440-48-4",
+    "name_cn": "金属钴（钴粉）",
+    "name_en": "Cobalt",
+    "formula": "Co",
+    "hazard": "致敏/有害"
+  },
+  {
+    "cas": "7440-31-5",
+    "name_cn": "金属锡（锡粉/锡粒）",
+    "name_en": "Tin",
+    "formula": "Sn",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7439-92-1",
+    "name_cn": "金属铅",
+    "name_en": "Lead",
+    "formula": "Pb",
+    "hazard": "有毒/危害环境"
+  },
+  {
+    "cas": "7440-22-4",
+    "name_cn": "金属银（银粉/银线）",
+    "name_en": "Silver",
+    "formula": "Ag",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7440-57-5",
+    "name_cn": "金属金（金粉/金箔）",
+    "name_en": "Gold",
+    "formula": "Au",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7440-32-6",
+    "name_cn": "金属钛（钛粉/钛网）",
+    "name_en": "Titanium",
+    "formula": "Ti",
+    "hazard": "易燃(粉体)"
+  },
+  {
+    "cas": "7439-98-7",
+    "name_cn": "金属钼",
+    "name_en": "Molybdenum",
+    "formula": "Mo",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7440-33-7",
+    "name_cn": "金属钨",
+    "name_en": "Tungsten",
+    "formula": "W",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7440-21-3",
+    "name_cn": "单质硅（硅粉）",
+    "name_en": "Silicon",
+    "formula": "Si",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7704-34-9",
+    "name_cn": "升华硫（硫磺）",
+    "name_en": "Sulfur",
+    "formula": "S",
+    "hazard": "易燃"
+  },
+  {
+    "cas": "7553-56-2",
+    "name_cn": "单质碘（碘片）",
+    "name_en": "Iodine",
+    "formula": "I2",
+    "hazard": "有害/危害环境"
+  },
+  {
+    "cas": "16940-66-2",
+    "name_cn": "硼氢化钠",
+    "name_en": "Sodium borohydride",
+    "formula": "NaBH4",
+    "hazard": "遇湿放氢气/有毒"
+  },
+  {
+    "cas": "16853-85-3",
+    "name_cn": "氢化铝锂",
+    "name_en": "Lithium aluminum hydride",
+    "formula": "LiAlH4",
+    "hazard": "遇水剧烈燃烧"
+  },
+  {
+    "cas": "7646-69-7",
+    "name_cn": "氢化钠",
+    "name_en": "Sodium hydride",
+    "formula": "NaH",
+    "hazard": "遇水剧烈放气"
+  },
+  {
+    "cas": "76-05-1",
+    "name_cn": "三氟乙酸（TFA）",
+    "name_en": "Trifluoroacetic acid",
+    "formula": "CF3COOH",
+    "hazard": "强腐蚀性"
+  },
+  {
+    "cas": "104-15-4",
+    "name_cn": "对甲苯磺酸",
+    "name_en": "p-Toluenesulfonic acid",
+    "formula": "CH3C6H4SO3H",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "6192-52-5",
+    "name_cn": "一水合对甲苯磺酸",
+    "name_en": "p-Toluenesulfonic acid monohydrate",
+    "formula": "C7H8O3S·H2O",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "288-32-4",
+    "name_cn": "咪唑",
+    "name_en": "Imidazole",
+    "formula": "C3H4N2",
+    "hazard": "腐蚀性/生殖毒性"
+  },
+  {
+    "cas": "66-71-7",
+    "name_cn": "1,10-菲啰啉（邻菲啰啉）",
+    "name_en": "1,10-Phenanthroline",
+    "formula": "C12H8N2",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "366-18-7",
+    "name_cn": "2,2'-联吡啶",
+    "name_en": "2,2'-Bipyridine",
+    "formula": "C10H8N2",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "65-85-0",
+    "name_cn": "苯甲酸",
+    "name_en": "Benzoic acid",
+    "formula": "C6H5COOH",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "69-72-7",
+    "name_cn": "水杨酸",
+    "name_en": "Salicylic acid",
+    "formula": "C7H6O3",
+    "hazard": "有害/刺激性"
+  },
+  {
+    "cas": "108-95-2",
+    "name_cn": "苯酚",
+    "name_en": "Phenol",
+    "formula": "C6H5OH",
+    "hazard": "剧毒/腐蚀性"
+  },
+  {
+    "cas": "62-53-3",
+    "name_cn": "苯胺",
+    "name_en": "Aniline",
+    "formula": "C6H5NH2",
+    "hazard": "有毒/致癌警示"
+  },
+  {
+    "cas": "108-46-3",
+    "name_cn": "间苯二酚（雷琐酚）",
+    "name_en": "Resorcinol",
+    "formula": "C6H6O2",
+    "hazard": "有害/危害环境"
+  },
+  {
+    "cas": "123-31-9",
+    "name_cn": "对苯二酚（氢醌）",
+    "name_en": "Hydroquinone",
+    "formula": "C6H6O2",
+    "hazard": "有毒/致癌警示"
+  },
+  {
+    "cas": "62-31-7",
+    "name_cn": "盐酸多巴胺",
+    "name_en": "Dopamine hydrochloride",
+    "formula": "C8H11NO2·HCl",
+    "hazard": "普通"
+  },
+  {
+    "cas": "77-86-1",
+    "name_cn": "三羟甲基氨基甲烷（Tris）",
+    "name_en": "Tris(hydroxymethyl)aminomethane",
+    "formula": "C4H11NO3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7365-45-9",
+    "name_cn": "HEPES 缓冲剂",
+    "name_en": "HEPES",
+    "formula": "C8H18N2O4S",
+    "hazard": "普通"
+  },
+  {
+    "cas": "6381-77-7",
+    "name_cn": "异抗坏血酸钠",
+    "name_en": "Sodium erythorbate",
+    "formula": "C6H7NaO6",
+    "hazard": "普通"
+  },
+  {
+    "cas": "10034-99-8",
+    "name_cn": "七水合硫酸镁",
+    "name_en": "Magnesium sulfate heptahydrate",
+    "formula": "MgSO4·7H2O",
+    "hazard": "普通"
+  },
+  {
+    "cas": "10377-60-3",
+    "name_cn": "硝酸镁",
+    "name_en": "Magnesium nitrate",
+    "formula": "Mg(NO3)2",
+    "hazard": "氧化性"
+  },
+  {
+    "cas": "13446-18-9",
+    "name_cn": "六水合硝酸镁",
+    "name_en": "Magnesium nitrate hexahydrate",
+    "formula": "Mg(NO3)2·6H2O",
+    "hazard": "氧化性"
+  },
+  {
+    "cas": "1309-42-8",
+    "name_cn": "氢氧化镁",
+    "name_en": "Magnesium hydroxide",
+    "formula": "Mg(OH)2",
+    "hazard": "普通"
+  },
+  {
+    "cas": "546-93-0",
+    "name_cn": "碳酸镁",
+    "name_en": "Magnesium carbonate",
+    "formula": "MgCO3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7791-20-0",
+    "name_cn": "六水合氯化镍",
+    "name_en": "Nickel(II) chloride hexahydrate",
+    "formula": "NiCl2·6H2O",
+    "hazard": "有毒/致癌"
+  },
+  {
+    "cas": "13478-00-7",
+    "name_cn": "六水合硝酸镍",
+    "name_en": "Nickel(II) nitrate hexahydrate",
+    "formula": "Ni(NO3)2·6H2O",
+    "hazard": "氧化性/有毒"
+  },
+  {
+    "cas": "7791-13-1",
+    "name_cn": "六水合氯化钴",
+    "name_en": "Cobalt(II) chloride hexahydrate",
+    "formula": "CoCl2·6H2O",
+    "hazard": "有毒/致癌"
+  },
+  {
+    "cas": "10026-22-9",
+    "name_cn": "六水合硝酸钴",
+    "name_en": "Cobalt(II) nitrate hexahydrate",
+    "formula": "Co(NO3)2·6H2O",
+    "hazard": "氧化性/有毒"
+  },
+  {
+    "cas": "10026-24-1",
+    "name_cn": "七水合硫酸钴",
+    "name_en": "Cobalt(II) sulfate heptahydrate",
+    "formula": "CoSO4·7H2O",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "10025-77-1",
+    "name_cn": "六水合三氯化铁",
+    "name_en": "Iron(III) chloride hexahydrate",
+    "formula": "FeCl3·6H2O",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "7782-61-8",
+    "name_cn": "九水合硝酸铁",
+    "name_en": "Iron(III) nitrate nonahydrate",
+    "formula": "Fe(NO3)3·9H2O",
+    "hazard": "氧化性/刺激性"
+  },
+  {
+    "cas": "10124-43-3",
+    "name_cn": "硫酸钴",
+    "name_en": "Cobalt(II) sulfate",
+    "formula": "CoSO4",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "7784-27-2",
+    "name_cn": "九水合硝酸铝",
+    "name_en": "Aluminum nitrate nonahydrate",
+    "formula": "Al(NO3)3·9H2O",
+    "hazard": "氧化性/刺激性"
+  },
+  {
+    "cas": "7784-24-9",
+    "name_cn": "十二水合硫酸铝钾（明矾）",
+    "name_en": "Aluminum potassium sulfate dodecahydrate",
+    "formula": "KAl(SO4)2·12H2O",
+    "hazard": "普通"
+  },
+  {
+    "cas": "10043-01-3",
+    "name_cn": "硫酸铝",
+    "name_en": "Aluminum sulfate",
+    "formula": "Al2(SO4)3",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "10025-69-1",
+    "name_cn": "二水合氯化亚锡",
+    "name_en": "Tin(II) chloride dihydrate",
+    "formula": "SnCl2·2H2O",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "18282-10-5",
+    "name_cn": "二氧化锡",
+    "name_en": "Tin(IV) oxide",
+    "formula": "SnO2",
+    "hazard": "普通"
+  },
+  {
+    "cas": "10099-74-8",
+    "name_cn": "硝酸铅",
+    "name_en": "Lead(II) nitrate",
+    "formula": "Pb(NO3)2",
+    "hazard": "氧化性/有毒"
+  },
+  {
+    "cas": "6080-56-4",
+    "name_cn": "三水合乙酸铅",
+    "name_en": "Lead(II) acetate trihydrate",
+    "formula": "Pb(CH3COO)2·3H2O",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "1344-57-6",
+    "name_cn": "硫酸氧钒",
+    "name_en": "Vanadyl sulfate",
+    "formula": "VOSO4",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "27774-13-6",
+    "name_cn": "水合硫酸氧钒",
+    "name_en": "Vanadyl sulfate hydrate",
+    "formula": "VOSO4·xH2O",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "12027-67-7",
+    "name_cn": "七钼酸铵四水合物",
+    "name_en": "Ammonium heptamolybdate tetrahydrate",
+    "formula": "(NH4)6Mo7O24·4H2O",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "11120-25-5",
+    "name_cn": "仲钨酸铵",
+    "name_en": "Ammonium paratungstate",
+    "formula": "(NH4)10H2(W2O7)6",
+    "hazard": "普通"
+  },
+  {
+    "cas": "7803-55-6",
+    "name_cn": "偏钒酸铵",
+    "name_en": "Ammonium metavanadate",
+    "formula": "NH4VO3",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "631-61-8",
+    "name_cn": "乙酸铵",
+    "name_en": "Ammonium acetate",
+    "formula": "CH3COONH4",
+    "hazard": "普通"
+  },
+  {
+    "cas": "506-87-6",
+    "name_cn": "碳酸铵",
+    "name_en": "Ammonium carbonate",
+    "formula": "(NH4)2CO3",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "1066-33-7",
+    "name_cn": "碳酸氢铵",
+    "name_en": "Ammonium bicarbonate",
+    "formula": "NH4HCO3",
+    "hazard": "普通"
+  },
+  {
+    "cas": "6484-52-2",
+    "name_cn": "硝酸铵",
+    "name_en": "Ammonium nitrate",
+    "formula": "NH4NO3",
+    "hazard": "氧化性/易制爆"
+  },
+  {
+    "cas": "12125-01-8",
+    "name_cn": "氟化铵",
+    "name_en": "Ammonium fluoride",
+    "formula": "NH4F",
+    "hazard": "有毒"
+  },
+  {
+    "cas": "1341-49-7",
+    "name_cn": "氟化氢铵",
+    "name_en": "Ammonium bifluoride",
+    "formula": "NH4HF2",
+    "hazard": "强腐蚀/有毒"
+  },
+  {
+    "cas": "7664-39-3",
+    "name_cn": "氢氟酸",
+    "name_en": "Hydrofluoric acid",
+    "formula": "HF",
+    "hazard": "剧毒/强腐蚀"
+  },
+  {
+    "cas": "7601-90-3",
+    "name_cn": "高氯酸",
+    "name_en": "Perchloric acid",
+    "formula": "HClO4",
+    "hazard": "强氧化/强腐蚀"
+  },
+  {
+    "cas": "10034-85-2",
+    "name_cn": "氢碘酸",
+    "name_en": "Hydriodic acid",
+    "formula": "HI",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "10035-10-6",
+    "name_cn": "氢溴酸",
+    "name_en": "Hydrobromic acid",
+    "formula": "HBr",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "1333-82-0",
+    "name_cn": "三氧化铬（铬酐）",
+    "name_en": "Chromium(VI) oxide",
+    "formula": "CrO3",
+    "hazard": "强氧化/剧毒/致癌"
+  },
+  {
+    "cas": "7681-52-9",
+    "name_cn": "次氯酸钠",
+    "name_en": "Sodium hypochlorite",
+    "formula": "NaClO",
+    "hazard": "腐蚀性/氧化性"
+  },
+  {
+    "cas": "7681-38-1",
+    "name_cn": "硫酸氢钠",
+    "name_en": "Sodium bisulfate",
+    "formula": "NaHSO4",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "7646-93-7",
+    "name_cn": "硫酸氢钾",
+    "name_en": "Potassium bisulfate",
+    "formula": "KHSO4",
+    "hazard": "腐蚀性"
+  },
+  {
+    "cas": "7758-19-2",
+    "name_cn": "亚氯酸钠",
+    "name_en": "Sodium chlorite",
+    "formula": "NaClO2",
+    "hazard": "强氧化/有毒"
+  },
+  {
+    "cas": "7789-38-0",
+    "name_cn": "溴酸钠",
+    "name_en": "Sodium bromate",
+    "formula": "NaBrO3",
+    "hazard": "强氧化性"
+  },
+  {
+    "cas": "7758-01-2",
+    "name_cn": "溴酸钾",
+    "name_en": "Potassium bromate",
+    "formula": "KBrO3",
+    "hazard": "强氧化/致癌警示"
+  },
+  {
+    "cas": "7758-05-6",
+    "name_cn": "碘酸钾",
+    "name_en": "Potassium iodate",
+    "formula": "KIO3",
+    "hazard": "氧化性"
+  },
+  {
+    "cas": "7681-55-2",
+    "name_cn": "碘酸钠",
+    "name_en": "Sodium iodate",
+    "formula": "NaIO3",
+    "hazard": "氧化性"
+  },
+  {
+    "cas": "13746-66-2",
+    "name_cn": "铁氰化钾（赤血盐）",
+    "name_en": "Potassium ferricyanide",
+    "formula": "K3[Fe(CN)6]",
+    "hazard": "普通"
+  },
+  {
+    "cas": "14459-95-1",
+    "name_cn": "三水合亚铁氰化钾（黄血盐）",
+    "name_en": "Potassium ferrocyanide trihydrate",
+    "formula": "K4[Fe(CN)6]·3H2O",
+    "hazard": "普通"
+  },
+  {
+    "cas": "1762-95-4",
+    "name_cn": "硫氰酸铵",
+    "name_en": "Ammonium thiocyanate",
+    "formula": "NH4SCN",
+    "hazard": "有害"
+  },
+  {
+    "cas": "333-20-0",
+    "name_cn": "硫氰酸钾",
+    "name_en": "Potassium thiocyanate",
+    "formula": "KSCN",
+    "hazard": "有害"
+  },
+  {
+    "cas": "540-72-7",
+    "name_cn": "硫氰酸钠",
+    "name_en": "Sodium thiocyanate",
+    "formula": "NaSCN",
+    "hazard": "有害"
+  },
+  {
+    "cas": "3012-65-5",
+    "name_cn": "柠檬酸氢二铵",
+    "name_en": "Ammonium citrate dibasic",
+    "formula": "(NH4)2HC6H5O7",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "3458-72-8",
+    "name_cn": "柠檬酸三铵",
+    "name_en": "Ammonium citrate tribasic",
+    "formula": "(NH4)3C6H5O7",
+    "hazard": "刺激性"
+  },
+  {
+    "cas": "108-78-1",
+    "name_cn": "三聚氰胺",
+    "name_en": "Melamine",
+    "formula": "C3H6N6",
+    "hazard": "致癌警示"
+  },
+  {
+    "cas": "62-56-6",
+    "name_cn": "硫脲",
+    "name_en": "Thiourea",
+    "formula": "CH4N2S",
+    "hazard": "有毒/致癌警示"
+  },
+  {
+    "cas": "75-15-0",
+    "name_cn": "二硫化碳",
+    "name_en": "Carbon disulfide",
+    "formula": "CS2",
+    "hazard": "极易燃/有毒"
+  },
+  {
+    "cas": "75-00-3",
+    "name_cn": "氯乙烷",
+    "name_en": "Chloroethane",
+    "formula": "C2H5Cl",
+    "hazard": "易燃"
+  },
+  {
+    "cas": "107-06-2",
+    "name_cn": "1,2-二氯乙烷",
+    "name_en": "1,2-Dichloroethane",
+    "formula": "C2H4Cl2",
+    "hazard": "易燃/致癌"
+  },
+  {
+    "cas": "108-90-7",
+    "name_cn": "氯苯",
+    "name_en": "Chlorobenzene",
+    "formula": "C6H5Cl",
+    "hazard": "易燃/有害"
+  },
+  {
+    "cas": "110-00-9",
+    "name_cn": "呋喃",
+    "name_en": "Furan",
+    "formula": "C4H4O",
+    "hazard": "极易燃/致癌"
+  },
+  {
+    "cas": "98-95-3",
+    "name_cn": "硝基苯",
+    "name_en": "Nitrobenzene",
+    "formula": "C6H5NO2",
+    "hazard": "有毒/致癌"
+  },
+  {
+    "cas": "71-43-2",
+    "name_cn": "苯",
+    "name_en": "Benzene",
+    "formula": "C6H6",
+    "hazard": "易燃/剧毒/致癌"
+  },
+  {
+    "cas": "100-42-5",
+    "name_cn": "苯乙烯",
+    "name_en": "Styrene",
+    "formula": "C8H8",
+    "hazard": "易燃/有害"
+  },
+  {
+    "cas": "100-51-6",
+    "name_cn": "苯甲醇",
+    "name_en": "Benzyl alcohol",
+    "formula": "C7H8O",
+    "hazard": "有害"
+  },
+  {
+    "cas": "100-52-7",
+    "name_cn": "苯甲醛",
+    "name_en": "Benzaldehyde",
+    "formula": "C7H6O",
+    "hazard": "有害"
+  },
+  {
+    "cas": "75-36-5",
+    "name_cn": "乙酰氯",
+    "name_en": "Acetyl chloride",
+    "formula": "CH3COCl",
+    "hazard": "易燃/强腐蚀"
+  },
+  {
+    "cas": "108-24-7",
+    "name_cn": "乙酸酐",
+    "name_en": "Acetic anhydride",
+    "formula": "(CH3CO)2O",
+    "hazard": "易燃/腐蚀/易制毒"
+  },
+  {
+    "cas": "7719-12-2",
+    "name_cn": "三氯化磷",
+    "name_en": "Phosphorus trichloride",
+    "formula": "PCl3",
+    "hazard": "剧毒/强腐蚀"
+  },
+  {
+    "cas": "7719-09-7",
+    "name_cn": "亚硫酰氯（氯化亚砜）",
+    "name_en": "Thionyl chloride",
+    "formula": "SOCl2",
+    "hazard": "剧毒/强腐蚀"
+  },
+  {
+    "cas": "79-37-8",
+    "name_cn": "草酰氯",
+    "name_en": "Oxalyl chloride",
+    "formula": "(COCl)2",
+    "hazard": "剧毒/强腐蚀"
+  },
+  {
+    "cas": "10025-87-3",
+    "name_cn": "三氯氧磷",
+    "name_en": "Phosphoryl chloride",
+    "formula": "POCl3",
+    "hazard": "剧毒/强腐蚀"
+  },
+  {
+    "cas": "7550-45-0",
+    "name_cn": "四氯化钛",
+    "name_en": "Titanium tetrachloride",
+    "formula": "TiCl4",
+    "hazard": "强腐蚀/遇水发烟"
+  },
+  {
+    "cas": "546-68-9",
+    "name_cn": "钛酸四异丙酯",
+    "name_en": "Titanium(IV) isopropoxide",
+    "formula": "Ti[OCH(CH3)2]4",
+    "hazard": "易燃/刺激性"
+  },
+  {
+    "cas": "5593-70-4",
+    "name_cn": "钛酸四丁酯",
+    "name_en": "Tetrabutyl titanate",
+    "formula": "Ti(OC4H9)4",
+    "hazard": "易燃/刺激性"
+  },
+  {
+    "cas": "78-10-4",
+    "name_cn": "正硅酸乙酯（TEOS）",
+    "name_en": "Tetraethyl orthosilicate",
+    "formula": "Si(OC2H5)4",
+    "hazard": "易燃/有害"
+  }
+]

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0F4C81" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>ChemScan 实验室试剂扫码</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <!-- 顶部栏 -->
+  <header class="topbar">
+    <button id="btnModeToggle" class="btn btn-in" type="button">入库 +</button>
+    <div class="spacer"></div>
+    <button id="btnRecordsView" class="btn btn-dark-outline" type="button">台账</button>
+    <button id="btnOpenDocs" class="btn btn-dark-outline" type="button">金山表格</button>
+    <button id="btnOpenSettings" class="btn btn-dark-outline" type="button">设置</button>
+  </header>
+
+  <!-- 分区快捷栏 -->
+  <div class="zone-bar">
+    <span style="font-size:12px;white-space:nowrap;">当前分区</span>
+    <select id="selActiveZone" class="zone-select"></select>
+    <button id="btnScanZoneQr" class="btn btn-dark-outline" type="button" style="padding:6px 10px;font-size:12px;">扫区码</button>
+  </div>
+
+  <!-- 主扫码/录入视图 -->
+  <main id="viewScanner" class="panel">
+    <div id="tvScanStatus" class="status-banner">本地离线 CAS 字典加载中...</div>
+
+    <input id="fileCameraBottle" type="file" accept="image/*" capture="environment" class="hidden" />
+    <input id="fileCameraQr" type="file" accept="image/*" capture="environment" class="hidden" />
+
+    <div class="card">
+      <div class="action-grid">
+        <button id="btnSnapBottle" class="btn btn-primary action-hero" type="button">
+          📷 拍瓶身识别 CAS（全手机兼容）
+        </button>
+        <button id="btnScanZoneLive" class="btn btn-outline" type="button">🔲 扫区码锁区</button>
+        <button id="btnManualEntry" class="btn btn-outline" type="button">✍️ 手动录 CAS</button>
+      </div>
+
+      <div id="qrVideoBox" class="video-wrap hidden">
+        <video id="qrVideo" playsinline muted></video>
+        <div class="video-tip">
+          <span>对准柜门分区二维码</span>
+          <div class="row">
+            <button id="btnFallbackPhotoQr" class="btn btn-dark-outline" type="button" style="padding:4px 8px;font-size:12px;">拍照扫</button>
+            <button id="btnCloseQrVideo" class="btn btn-dark-outline" type="button" style="padding:4px 8px;font-size:12px;">关闭</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CAS 优先核对与提交卡片 -->
+    <section id="confirmCard" class="card hidden">
+      <div id="tvStockPill" class="stock-pill">SKU 余量：0 瓶</div>
+
+      <div class="row" style="margin-bottom:10px;">
+        <button id="btnDirIn" class="btn btn-in" type="button" style="flex:1;">入库 (+)</button>
+        <button id="btnDirOut" class="btn btn-outline" type="button" style="flex:1;">出库 (-)</button>
+        <div class="qty-box">
+          <button id="btnQtyMinus" class="btn btn-outline" type="button" style="padding:6px 12px;">-</button>
+          <input id="etQty" type="number" min="1" value="1" />
+          <button id="btnQtyPlus" class="btn btn-outline" type="button" style="padding:6px 12px;">+</button>
+        </div>
+      </div>
+
+      <div class="row" style="align-items:flex-end;">
+        <div class="field" style="flex:1;">
+          <label for="etCas">CAS 号 *（优先自动查标准名称）</label>
+          <input id="etCas" type="text" placeholder="如 7681-11-0" />
+        </div>
+        <button id="btnLookupCas" class="btn btn-accent" type="button" style="height:38px;margin-bottom:10px;">查名称</button>
+      </div>
+
+      <div class="field">
+        <label for="etNameCn">样品名称 *</label>
+        <input id="etNameCn" type="text" placeholder="自动匹配或手动补充" />
+      </div>
+
+      <div class="row">
+        <div class="field" style="flex:1.3;">
+          <label for="etNameEn">英文名称</label>
+          <input id="etNameEn" type="text" />
+        </div>
+        <div class="field" style="flex:0.8;">
+          <label for="etFormula">分子式</label>
+          <input id="etFormula" type="text" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="etSpec">规格/质量</label>
+          <input id="etSpec" type="text" placeholder="如 500g / 500mL" />
+        </div>
+        <div class="field">
+          <label for="etPurity">纯度/级别</label>
+          <input id="etPurity" type="text" placeholder="如 AR / 99%" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="etBrand">品牌/厂家</label>
+          <input id="etBrand" type="text" />
+        </div>
+        <div class="field">
+          <label for="etCatalogNo">货号</label>
+          <input id="etCatalogNo" type="text" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="etLotNo">批号</label>
+          <input id="etLotNo" type="text" />
+        </div>
+        <div class="field">
+          <label for="etPurchaseDate">购买时间</label>
+          <input id="etPurchaseDate" type="date" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="selConfirmZone">所属分区</label>
+          <select id="selConfirmZone"></select>
+        </div>
+        <div class="field">
+          <label for="etLocation">具体位置</label>
+          <input id="etLocation" type="text" placeholder="如 靠前/左" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="etNote">备注 / 危化品属性</label>
+        <input id="etNote" type="text" />
+      </div>
+
+      <div class="row">
+        <button id="btnCancelConfirm" class="btn btn-outline" type="button" style="flex:1;">取消</button>
+        <button id="btnSubmitConfirm" class="btn btn-primary" type="button" style="flex:2;">确认提交</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 本地台账视图 -->
+  <section id="viewRecords" class="panel hidden">
+    <div class="card">
+      <div class="tabs" style="margin-bottom:8px;">
+        <button id="btnTabStock" class="btn btn-primary" type="button">当前库存</button>
+        <button id="btnTabLogs" class="btn btn-outline" type="button">出入库流水</button>
+      </div>
+      <div class="field" style="margin-bottom:8px;">
+        <label for="selFilterZone">按分区筛选</label>
+        <select id="selFilterZone"></select>
+      </div>
+      <div class="row" style="flex-wrap:wrap;">
+        <button id="btnRetrySync" class="btn btn-accent" type="button" style="flex:1;">补传未同步</button>
+        <button id="btnCopyTsv" class="btn btn-outline" type="button" style="flex:1;">复制17列粘贴行</button>
+        <button id="btnExportCsv" class="btn btn-outline" type="button" style="flex:1;">导出CSV</button>
+      </div>
+    </div>
+
+    <div id="tvRecordsSummary" class="status-banner">暂无记录</div>
+    <div id="recordsList" class="card"></div>
+  </section>
+</div>
+
+<!-- 设置与分区管理弹窗 -->
+<div id="settingsModal" class="modal-backdrop hidden">
+  <div class="modal-card">
+    <div class="modal-header">
+      <h3>金山表格与分区设置</h3>
+      <button id="btnCloseSettings" class="btn btn-outline" type="button" style="padding:4px 10px;">关闭</button>
+    </div>
+
+    <div class="field">
+      <label for="etWorkerUrl">Cloudflare Worker 转发地址（网页端自动写入必填）</label>
+      <input id="etWorkerUrl" type="url" placeholder="https://chemscan-proxy.xxx.workers.dev" />
+    </div>
+
+    <div class="field">
+      <label for="etPasscode">课题组访问口令（可选，若 Worker 配了 ACCESS_PASSCODE 则填）</label>
+      <input id="etPasscode" type="password" placeholder="未设置请留空" />
+    </div>
+
+    <div class="field">
+      <label for="etDocsUrl">金山表格主链接</label>
+      <input id="etDocsUrl" type="url" placeholder="https://www.kdocs.cn/l/..." />
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="etOperator">默认操作人</label>
+        <input id="etOperator" type="text" placeholder="如 张三" />
+      </div>
+      <div class="field">
+        <label for="etDefaultLocation">默认具体位置</label>
+        <input id="etDefaultLocation" type="text" placeholder="可选" />
+      </div>
+    </div>
+
+    <div class="row" style="margin-bottom:12px;">
+      <button id="btnCopyShareConfig" class="btn btn-outline" type="button" style="flex:1;">
+        复制课题组一键配置链接（发群即用）
+      </button>
+    </div>
+
+    <h4 style="margin:8px 0;font-size:14px;">分区名称与子表链接管理</h4>
+    <div id="zoneConfigList"></div>
+    <div class="row" style="margin-top:8px;margin-bottom:12px;">
+      <input id="etNewZoneName" type="text" placeholder="新增分区名称" style="flex:1;height:38px;border:1px solid #cbd5e1;border-radius:8px;padding:0 10px;" />
+      <button id="btnAddZone" class="btn btn-outline" type="button">+ 添加分区</button>
+    </div>
+
+    <button id="btnSaveSettings" class="btn btn-primary" type="button" style="width:100%;padding:12px;">保存全部设置</button>
+  </div>
+</div>
+
+<div id="toastBox" class="toast hidden"></div>
+</body>
+</html>

@@ -48,3 +48,13 @@
 
 1. **绑定分区链接并打印贴纸**：在金山表格切换至各分区 Sheet 复制对应链接，填入 App **「分区码 → 绑链接/编辑」**，点击 **「二维码贴纸 → 保存/分享打印」** 贴在对应柜门。
 2. **扫柜门锁区 → 连扫瓶身**：打开 App 扫一下柜门二维码锁定分区，切换顶部 **`入库 +`** / **`出库 -`**，逐瓶对准标签 CAS 号即可自动完成核对与在线同步。
+
+---
+
+## 四、跨平台网页端（纯血鸿蒙 5.0+ / iPhone / 微信通用）
+
+仓库 [`web/`](web/) 目录下提供了免安装的高兼容 PWA 网页版，与安卓 APK 共用同一套 **273 种离线 CAS 字典**、同一套 **分区二维码** 和 **同一张金山表格**：
+- **高兼容拍照架构**：主扫描调用系统原生相机（自动微距对焦），前端只加载 ~2 MB 英文数字 OCR 引擎专抓 `CAS号 + 规格 + 纯度`，随后 0ms 查本地字典或联网 PubChem 补全标准中文名、英文名与分子式，规避 iOS/鸿蒙内存溢出与视频流黑屏坑。
+- **一键部署免费 HTTPS 网址**：在 GitHub 仓库打开 **Settings → Pages → Source 选择 `GitHub Actions`**，推送代码或手动运行 `Deploy ChemScan Web PWA to GitHub Pages` 即可得到 `https://<用户名>.github.io/ChemScan/`（手机浏览器点「添加到主屏幕」即可像原生 App 一样使用）。
+- **网页端直连金山表格**：按 [`cloudflare_worker/README.md`](cloudflare_worker/README.md) 3 分钟部署免费 Cloudflare Worker 转发层，即可绕过浏览器 CORS 跨域限制并保护 `AirScript-Token`。
+
